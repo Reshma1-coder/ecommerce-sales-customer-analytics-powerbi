@@ -84,15 +84,19 @@ Product demand versus revenue analysis
 Top 10 countries by revenue
 👥 RFM Customer Segmentation
 
-Dashboard Preview
-1. Executive Dashboard
-Executive Dashboard
+## Dashboard Preview
 
-2. Customer Segmentation & Behavior Analysis
-Customer Segmentation
+### 1. Executive Dashboard
 
-3. Product & Market Intelligence
-Product and Market Intelligence
+![Executive Dashboard](01_Executive_Dashboard.png)
+
+### 2. Customer Segmentation & Behavior Analysis
+
+![Customer Segmentation](02_Customer_Segmentation.png)
+
+### 3. Product & Market Intelligence
+
+![Product and Market Intelligence](03_Product_Market_Intelligence.png)
 
 Customers were evaluated using:
 
