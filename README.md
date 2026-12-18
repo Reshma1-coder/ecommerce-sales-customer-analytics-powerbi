@@ -8,13 +8,14 @@ The analysis covers historical e-commerce transactions from December 2009 to Dec
 
 The objective is to analyze sales performance, customer purchasing behavior, product demand, geographic revenue distribution, and customer value through RFM segmentation.
 
-🎯 Business Objectives
-Analyze revenue and order trends over time.
-Evaluate customer purchasing patterns.
-Identify high-value customer segments.
-Understand geographic revenue concentration.
-Identify top-performing products.
-Support data-driven business recommendations.
+## Business Objectives
+
+- Analyze revenue and order trends over time.
+- Evaluate customer purchasing behavior.
+- Identify high-value customer segments.
+- Analyze geographic revenue distribution.
+- Evaluate product performance.
+  
 🛠️ Tools & Technologies
 Power BI Desktop: Interactive dashboard development
 Power Query: Data cleaning and transformation
