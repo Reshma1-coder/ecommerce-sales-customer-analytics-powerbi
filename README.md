@@ -84,6 +84,16 @@ Product demand versus revenue analysis
 Top 10 countries by revenue
 👥 RFM Customer Segmentation
 
+Dashboard Preview
+1. Executive Dashboard
+Executive Dashboard
+
+2. Customer Segmentation & Behavior Analysis
+Customer Segmentation
+
+3. Product & Market Intelligence
+Product and Market Intelligence
+
 Customers were evaluated using:
 
 Recency: Days since their most recent qualifying purchase
