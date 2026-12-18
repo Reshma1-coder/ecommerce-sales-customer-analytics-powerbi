@@ -1,5 +1,7 @@
 E-Commerce Sales & Customer Intelligence Dashboard
+
 Power BI | Power Query | DAX | Business Intelligence | Customer Analytics
+
 📊 Project Overview
 
 This project presents an interactive Power BI business intelligence report developed using the Online Retail II dataset from the UCI Machine Learning Repository.
