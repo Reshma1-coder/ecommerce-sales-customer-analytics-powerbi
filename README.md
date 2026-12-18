@@ -1,4 +1,4 @@
-E-Commerce Sales & Customer Intelligence Dashboard
+## E-Commerce Sales & Customer Intelligence Dashboard
 
 Power BI | Power Query | DAX | Business Intelligence | Customer Analytics
 
@@ -18,13 +18,19 @@ The objective is to analyze sales performance, customer purchasing behavior, pro
 - Analyze geographic revenue distribution.
 - Evaluate product performance.
   
-🛠️ Tools & Technologies
-Power BI Desktop: Interactive dashboard development
-Power Query: Data cleaning and transformation
-DAX: KPI calculations and customer segmentation
-Microsoft Excel: Source dataset format
-GitHub: Project documentation and portfolio presentation
-📂 Dataset
+## Tools & Technologies
+
+- Power BI Desktop: Interactive dashboard development
+
+- Power Query: Data cleaning and transformation
+
+- DAX: KPI calculations and customer segmentation
+
+- Microsoft Excel: Source dataset format
+
+- GitHub: Project documentation and portfolio presentation
+
+## Dataset
 
 Dataset: Online Retail II
 Source: UCI Machine Learning Repository
@@ -35,7 +41,7 @@ The dataset includes invoice identifiers, product codes, descriptions, quantitie
 
 Dataset reference: https://archive.ics.uci.edu/dataset/502/online+retail+ii
 
-🧹 Data Preparation
+## Data Preparation
 
 Data preparation was performed using Power Query.
 
@@ -53,14 +59,17 @@ Created preliminary merchandise classifications for product analysis.
 
 Methodology note: Revenue calculations represent qualifying positive sales before deducting cancellations or returns. Customer-level analysis excludes records without identifiable customer IDs.
 
-📈 Key Performance Indicators
+## Key Performance Indicators
+
 KPI	Result
 Qualifying Sales Revenue	£20.97M
 Total Orders	40,077
 Unique Customers	5,878
 Average Order Value	£523.31
 Repeat Purchase Rate	72.39%
-📊 Dashboard Pages
+
+## Dashboard Pages
+
 1. Executive Sales Overview
 
 Includes:
@@ -70,6 +79,7 @@ Monthly revenue and order-volume trends
 Customer purchase behavior
 Geographic revenue distribution
 Interactive Year and Country filters
+
 2. Customer Segmentation & Behavior Analysis
 
 Includes:
@@ -78,6 +88,7 @@ RFM customer segmentation
 Customer distribution by segment
 Revenue contribution by customer segment
 Purchase frequency versus customer spending
+
 3. Product & Market Intelligence
 
 Includes:
@@ -119,7 +130,7 @@ Total	5,878
 
 RFM segmentation represents a historical snapshot of the complete reporting period rather than dynamically recalculated segments.
 
-💡 Key Business Findings
+## Key Business Findings
 
 1. Customer revenue concentration
 
@@ -137,7 +148,7 @@ Approximately 72.39% of identifiable customers placed purchases on more than one
 
 Product revenue and units sold vary substantially, highlighting differences in sales volume and average selling prices.
 
-💼 Business Recommendations
+## Business Recommendations
 Investigate opportunities to retain high-value customers.
 Examine purchasing patterns among occasional customers.
 Evaluate potential opportunities in international markets.
@@ -146,13 +157,14 @@ Monitor customer purchasing patterns over time.
 
 These recommendations are exploratory and do not represent measured outcomes of business interventions.
 
-⚠️ Project Limitations
+## Project Limitations
 The dataset represents historical transactions, not current business performance.
 Customer analysis excludes transactions with missing customer identifiers.
 Revenue metrics represent qualifying positive sales, not net revenue after returns.
 Product classification uses preliminary rules and may require further validation.
 The dataset does not contain product costs, so profit margins cannot be calculated reliably.
 RFM segments are calculated using the complete historical dataset.
-📌 Project Purpose
+
+## Project Purpose
 
 This project was developed as a practical business intelligence portfolio project to demonstrate skills in data preparation, DAX, data modeling, customer analytics, and interactive dashboard development.
